@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sparkle Pro — Nettoyage Professionnel à Nouakchott</title>
+  <meta name="description" content="Sparkle Pro est le premier service de nettoyage professionnel à Nouakchott, Mauritanie. Résidentiel, bureaux, hôtels, post-construction. Réservez sur WhatsApp." />
+  <meta name="keywords" content="nettoyage Nouakchott, cleaning Mauritania, nettoyage professionnel, Sparkle Pro, تنظيف نواكشوط" />
+  <meta property="og:title" content="Sparkle Pro — Nettoyage Professionnel Nouakchott" />
+  <meta property="og:description" content="Le premier service de nettoyage haut de gamme de Nouakchott. Réservez en 60 secondes sur WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_MR" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --black: #0a0a0a;
+      --white: #ffffff;
+      --g1: #f5f5f7;
+      --g2: #e8e8ed;
+      --g3: #86868b;
+      --accent: #2563ff;
+      --accent-light: #eff3ff;
+      --green: #25D366;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--white);
+      color: var(--black);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── UTILS ── */
+    .on  { display: block !important; }
+    .oni { display: inline !important; }
+    [data-lang], [data-li] { display: none; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      background: rgba(255,255,255,0.88);
+      -webkit-backdrop-filter: blur(24px);
+      backdrop-filter: blur(24px);
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 3rem; height: 54px;
+    }
+    .nav-logo { font-size: 17px; font-weight: 500; letter-spacing: -0.3px; color: var(--black); text-decoration: none; }
+    .nav-logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { font-size: 13px; color: var(--g3); text-decoration: none; font-weight: 400; cursor: pointer; transition: color .2s; }
+    .nav-links a:hover { color: var(--black); }
+    .nav-right { display: flex; align-items: center; gap: 1rem; }
+    .lang-pills { display: flex; background: var(--g1); border-radius: 20px; padding: 3px; gap: 2px; }
+    .lp {
+      background: transparent; border: none; font-family: inherit;
+      font-size: 11px; font-weight: 500; color: var(--g3);
+      padding: 4px 10px; border-radius: 16px; cursor: pointer; transition: all .2s;
+    }
+    .lp.active { background: var(--white); color: var(--black); box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
+    .nav-cta {
+      background: var(--black); color: var(--white); border: none;
+      font-family: inherit; font-size: 12px; font-weight: 500;
+      padding: 8px 18px; border-radius: 20px; cursor: pointer; transition: background .2s;
+      text-decoration: none; display: inline-block;
+    }
+    .nav-cta:hover { background: #222; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh; padding: 120px 2rem 80px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; background: var(--white); position: relative; overflow: hidden;
+    }
+    .hero-orb-1 {
+      position: absolute; width: 700px; height: 700px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(37,99,255,0.07) 0%, transparent 70%);
+      top: -150px; right: -150px; pointer-events: none;
+    }
+    .hero-orb-2 {
+      position: absolute; width: 500px; height: 500px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(37,99,255,0.04) 0%, transparent 70%);
+      bottom: -80px; left: -80px; pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent-light); color: var(--accent);
+      font-size: 12px; font-weight: 500; padding: 7px 16px; border-radius: 20px;
+      margin-bottom: 2.25rem; position: relative; z-index: 1;
+    }
+    .hero-h1 {
+      font-size: clamp(56px, 10vw, 100px); font-weight: 300;
+      line-height: 1.0; letter-spacing: -3px; color: var(--black);
+      margin-bottom: 1.5rem; max-width: 860px; position: relative; z-index: 1;
+    }
+    .hero-h1 strong { font-weight: 500; }
+    .hero-h1 .blue { color: var(--accent); }
+    .hero-sub {
+      font-size: clamp(16px, 2.2vw, 21px); color: var(--g3); font-weight: 300;
+      line-height: 1.65; max-width: 520px; margin: 0 auto 2.75rem; position: relative; z-index: 1;
+    }
+    .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; position: relative; z-index: 1; }
+    .btn-black {
+      background: var(--black); color: var(--white); border: none;
+      font-family: inherit; font-size: 15px; font-weight: 500;
+      padding: 14px 30px; border-radius: 980px; cursor: pointer;
+      transition: all .25s; text-decoration: none; display: inline-block;
+    }
+    .btn-black:hover { background: #1a1a1a; transform: scale(1.02); }
+    .btn-gray {
+      background: var(--g1); color: var(--black); border: none;
+      font-family: inherit; font-size: 15px; font-weight: 500;
+      padding: 14px 30px; border-radius: 980px; cursor: pointer;
+      transition: all .25s; text-decoration: none; display: inline-block;
+    }
+    .btn-gray:hover { background: var(--g2); transform: scale(1.02); }
+    .scroll-hint {
+      position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      font-size: 10px; letter-spacing: 2px; color: var(--g3); text-transform: uppercase;
+    }
+    .scroll-line { width: 1px; height: 36px; background: linear-gradient(var(--g3), transparent); }
+
+    /* ── STATS ── */
+    .stats {
+      display: flex; justify-content: center; flex-wrap: wrap;
+      background: var(--g1); border-top: 1px solid var(--g2); border-bottom: 1px solid var(--g2);
+    }
+    .stat { padding: 2.5rem 3.5rem; text-align: center; border-right: 1px solid var(--g2); }
+    .stat:last-child { border-right: none; }
+    .stat-n { display: block; font-size: 40px; font-weight: 300; letter-spacing: -1.5px; color: var(--black); margin-bottom: 4px; }
+    .stat-l { font-size: 12px; color: var(--g3); font-weight: 400; }
+
+    /* ── SECTIONS ── */
+    .section { padding: 110px 2rem; }
+    .si { max-width: 980px; margin: 0 auto; }
+    .s-label {
+      font-size: 12px; font-weight: 500; color: var(--accent); letter-spacing: 0.5px;
+      margin-bottom: 1rem; display: flex; align-items: center; gap: 10px;
+    }
+    .s-label::before { content: ''; width: 22px; height: 1px; background: var(--accent); }
+    .s-h {
+      font-size: clamp(38px, 5.5vw, 58px); font-weight: 300; letter-spacing: -1.5px;
+      line-height: 1.05; margin-bottom: 1.25rem; color: var(--black);
+    }
+    .s-h strong { font-weight: 500; }
+    .s-p { font-size: 18px; color: var(--g3); font-weight: 300; line-height: 1.7; max-width: 540px; }
+
+    /* ── SERVICES ── */
+    .svc-bg { background: var(--white); }
+    .svc-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1px; background: var(--g2); border: 1px solid var(--g2);
+      border-radius: 20px; overflow: hidden; margin-top: 4rem;
+    }
+    .svc-card { background: var(--white); padding: 2.5rem 2rem; transition: background .2s; }
+    .svc-card:hover { background: var(--g1); }
+    .svc-icon {
+      width: 46px; height: 46px; border-radius: 12px; background: var(--g1);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; margin-bottom: 1.5rem; transition: background .2s;
+    }
+    .svc-card:hover .svc-icon { background: var(--g2); }
+    .svc-name { font-size: 18px; font-weight: 500; color: var(--black); margin-bottom: 0.6rem; letter-spacing: -0.3px; }
+    .svc-desc { font-size: 13px; color: var(--g3); line-height: 1.65; font-weight: 300; margin-bottom: 1.25rem; }
+    .svc-price { font-size: 12px; font-weight: 500; color: var(--accent); }
+
+    /* ── PRICING ── */
+    .prc-bg { background: var(--g1); }
+    .prc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 4rem; }
+    .prc-card {
+      background: var(--white); border-radius: 20px; padding: 2.5rem 2rem;
+      border: 1px solid var(--g2); transition: all .25s; position: relative;
+    }
+    .prc-card:hover { border-color: rgba(37,99,255,0.3); transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,0.06); }
+    .prc-card.feat { background: var(--black); border-color: var(--black); }
+    .prc-card.feat:hover { transform: translateY(-4px); }
+    .prc-badge {
+      display: inline-block; background: var(--accent); color: var(--white);
+      font-size: 10px; font-weight: 500; padding: 4px 12px; border-radius: 20px;
+      margin-bottom: 1.5rem; letter-spacing: 0.3px;
+    }
+    .prc-svc { font-size: 12px; color: var(--g3); margin-bottom: 0.75rem; }
+    .prc-card.feat .prc-svc { color: rgba(255,255,255,0.45); }
+    .prc-amt { font-size: 46px; font-weight: 300; letter-spacing: -2px; color: var(--black); line-height: 1; margin-bottom: 4px; }
+    .prc-card.feat .prc-amt { color: var(--white); }
+    .prc-unit { font-size: 12px; color: var(--g3); margin-bottom: 2rem; }
+    .prc-card.feat .prc-unit { color: rgba(255,255,255,0.35); }
+    .prc-feats { list-style: none; margin-bottom: 2rem; }
+    .prc-feats li {
+      font-size: 13px; color: var(--g3); padding: 10px 0;
+      border-bottom: 1px solid var(--g2); font-weight: 300;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .prc-card.feat .prc-feats li { color: rgba(255,255,255,0.55); border-color: rgba(255,255,255,0.08); }
+    .prc-feats li::before { content: '✓'; font-size: 11px; color: var(--accent); font-weight: 600; flex-shrink: 0; }
+    .prc-card.feat .prc-feats li::before { color: rgba(255,255,255,0.4); }
+    .prc-btn {
+      width: 100%; padding: 13px; border-radius: 980px;
+      font-family: inherit; font-size: 13px; font-weight: 500; cursor: pointer;
+      transition: all .2s; border: 1.5px solid var(--black);
+      background: transparent; color: var(--black);
+    }
+    .prc-btn:hover { background: var(--black); color: var(--white); }
+    .prc-btn.w { background: var(--white); border-color: var(--white); color: var(--black); }
+    .prc-btn.w:hover { background: var(--g2); }
+
+    /* ── WHY ── */
+    .why-bg { background: var(--white); }
+    .pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3rem; margin-top: 4rem; }
+    .pillar-n { font-size: 11px; color: var(--g3); margin-bottom: 1rem; }
+    .pillar-t { font-size: 18px; font-weight: 500; color: var(--black); letter-spacing: -0.3px; margin-bottom: 0.75rem; }
+    .pillar-d { font-size: 13px; color: var(--g3); line-height: 1.65; font-weight: 300; }
+
+    /* ── TIKTOK ── */
+    .tt-bg { background: var(--g1); }
+    .tt-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 4rem; }
+    .tt-card {
+      background: var(--white); border-radius: 20px; padding: 2rem;
+      border: 1px solid var(--g2); transition: all .25s;
+    }
+    .tt-card:hover { border-color: rgba(37,99,255,0.2); transform: translateY(-3px); }
+    .tt-num { font-size: 11px; color: var(--accent); font-weight: 500; margin-bottom: 0.75rem; }
+    .tt-title { font-size: 17px; font-weight: 500; color: var(--black); margin-bottom: 0.6rem; letter-spacing: -0.3px; }
+    .tt-desc { font-size: 13px; color: var(--g3); line-height: 1.65; font-weight: 300; }
+
+    /* ── CTA BAND ── */
+    .cta-band { background: var(--black); padding: 110px 2rem; text-align: center; }
+    .cta-band h2 { font-size: clamp(38px, 5.5vw, 64px); font-weight: 300; letter-spacing: -2px; color: var(--white); margin-bottom: 1.25rem; line-height: 1.05; }
+    .cta-band h2 strong { font-weight: 500; color: var(--accent); }
+    .cta-band p { font-size: 18px; color: rgba(255,255,255,0.4); font-weight: 300; margin-bottom: 2.75rem; }
+    .cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn-white-solid {
+      background: var(--white); color: var(--black); border: none;
+      font-family: inherit; font-size: 14px; font-weight: 500;
+      padding: 14px 28px; border-radius: 980px; cursor: pointer;
+      transition: all .2s; display: inline-block; text-decoration: none;
+    }
+    .btn-white-solid:hover { background: var(--g1); }
+    .btn-white-outline {
+      background: transparent; color: var(--white);
+      border: 1.5px solid rgba(255,255,255,0.22);
+      font-family: inherit; font-size: 14px; font-weight: 500;
+      padding: 14px 28px; border-radius: 980px; cursor: pointer;
+      transition: all .2s; display: inline-block; text-decoration: none;
+    }
+    .btn-white-outline:hover { border-color: var(--white); }
+
+    /* ── CONTACT ── */
+    .contact-bg { background: var(--g1); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 4rem; align-items: start; }
+    .wa-card { background: var(--black); border-radius: 24px; padding: 2.5rem; text-align: center; }
+    .wa-bubble { width: 58px; height: 58px; border-radius: 50%; background: var(--green); margin: 0 auto 1.25rem; display: flex; align-items: center; justify-content: center; font-size: 28px; }
+    .wa-title { font-size: 22px; font-weight: 500; color: var(--white); letter-spacing: -0.5px; margin-bottom: 0.4rem; }
+    .wa-sub { font-size: 13px; color: rgba(255,255,255,0.38); margin-bottom: 1.5rem; font-weight: 300; }
+    .wa-nums { display: flex; flex-direction: column; gap: 10px; margin-bottom: 1.75rem; }
+    .wa-row {
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(255,255,255,0.06); border-radius: 12px; padding: 13px 16px;
+    }
+    .wa-row-label { font-size: 11px; color: rgba(255,255,255,0.35); font-weight: 400; }
+    .wa-row-num { font-size: 18px; font-weight: 300; color: #4ade80; letter-spacing: -0.3px; }
+    .wa-ctas { display: flex; flex-direction: column; gap: 8px; }
+    .wa-btn-g {
+      width: 100%; padding: 13px; border-radius: 980px; color: var(--white);
+      border: none; font-family: inherit; font-size: 13px; font-weight: 500; cursor: pointer; transition: all .2s;
+      background: var(--green);
+    }
+    .wa-btn-g:hover { background: #1fb354; }
+    .wa-btn-go {
+      width: 100%; padding: 13px; border-radius: 980px;
+      background: rgba(37,211,102,0.12); border: 1px solid rgba(37,211,102,0.28);
+      color: #4ade80; font-family: inherit; font-size: 13px; font-weight: 500; cursor: pointer; transition: all .2s;
+    }
+    .wa-btn-go:hover { background: rgba(37,211,102,0.22); }
+    .wa-note { font-size: 11px; color: rgba(255,255,255,0.18); margin-top: 1rem; }
+    .form-card { background: var(--white); border-radius: 24px; padding: 2.5rem; border: 1px solid var(--g2); }
+    .form-title { font-size: 22px; font-weight: 500; color: var(--black); letter-spacing: -0.5px; margin-bottom: 0.4rem; }
+    .form-sub { font-size: 13px; color: var(--g3); margin-bottom: 2rem; font-weight: 300; }
+    .fg { margin-bottom: 1.25rem; }
+    .fl { display: block; font-size: 11px; font-weight: 500; color: var(--g3); letter-spacing: 0.3px; margin-bottom: 6px; }
+    .fi, .fs, .fta {
+      width: 100%; background: var(--g1); border: 1.5px solid transparent;
+      color: var(--black); padding: 12px 14px; border-radius: 10px;
+      font-family: inherit; font-size: 14px; font-weight: 300; outline: none; transition: all .2s;
+    }
+    .fi:focus, .fs:focus, .fta:focus { background: var(--white); border-color: var(--accent); box-shadow: 0 0 0 4px rgba(37,99,255,0.08); }
+    .fi.err { border-color: #ef4444; background: #fff5f5; }
+    .fta { height: 90px; resize: none; }
+    .f-submit {
+      width: 100%; padding: 14px; border-radius: 980px; background: var(--black);
+      color: var(--white); border: none; font-family: inherit;
+      font-size: 14px; font-weight: 500; cursor: pointer; transition: background .2s; margin-top: 0.5rem;
+    }
+    .f-submit:hover { background: #222; }
+    .toast {
+      display: none; background: #f0fdf4; border: 1px solid #bbf7d0;
+      border-radius: 10px; padding: 12px 16px; font-size: 13px;
+      color: #15803d; text-align: center; margin-top: 1rem;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--black); padding: 3rem;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .f-logo { font-size: 16px; font-weight: 500; color: var(--white); }
+    .f-logo span { color: var(--accent); }
+    .f-links { display: flex; gap: 2rem; }
+    .f-links a { font-size: 12px; color: rgba(255,255,255,0.3); text-decoration: none; cursor: pointer; transition: color .2s; }
+    .f-links a:hover { color: var(--white); }
+    .f-copy { font-size: 12px; color: rgba(255,255,255,0.18); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      nav { padding: 0 1.5rem; }
+      .nav-links { display: none; }
+      .svc-grid { grid-template-columns: 1fr 1fr; }
+      .prc-grid { grid-template-columns: 1fr; }
+      .tt-grid { grid-template-columns: 1fr 1fr; }
+      .pillars { grid-template-columns: 1fr 1fr; gap: 2rem; }
+      .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+    @media (max-width: 600px) {
+      .hero-h1 { letter-spacing: -1.5px; }
+      .svc-grid { grid-template-columns: 1fr; }
+      .tt-grid { grid-template-columns: 1fr; }
+      .stats { flex-direction: column; }
+      .stat { border-right: none; border-bottom: 1px solid var(--g2); }
+      .stat:last-child { border-bottom: none; }
+      footer { flex-direction: column; text-align: center; }
+      .f-links { flex-wrap: wrap; justify-content: center; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <a class="nav-logo" href="#">Sparkle<span>Pro</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#pricing">Tarifs</a></li>
+    <li><a href="#tiktok">TikTok</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-pills">
+      <button class="lp active" onclick="setL('fr')">FR</button>
+      <button class="lp" onclick="setL('ar')">AR</button>
+      <button class="lp" onclick="setL('en')">EN</button>
+    </div>
+    <a class="nav-cta" href="#contact">
+      <span data-li="fr" class="oni">Réserver</span>
+      <span data-li="ar">احجز</span>
+      <span data-li="en">Book now</span>
+    </a>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<div class="hero">
+  <div class="hero-orb-1"></div>
+  <div class="hero-orb-2"></div>
+  <div class="hero-badge">🇲🇷 Nouakchott, Mauritanie</div>
+  <h1 class="hero-h1">
+    <span data-lang="fr" class="on"><strong>Propre.</strong><br>Professionnel.<br><span class="blue">Toujours.</span></span>
+    <span data-lang="ar"><strong>نظيف.</strong><br>احترافي.<br><span class="blue">دائماً.</span></span>
+    <span data-lang="en"><strong>Clean.</strong><br>Professional.<br><span class="blue">Always.</span></span>
+  </h1>
+  <p class="hero-sub">
+    <span data-lang="fr" class="on">Le premier service de nettoyage professionnel de Nouakchott. Réservez en 60 secondes sur WhatsApp.</span>
+    <span data-lang="ar">أول خدمة تنظيف احترافية في نواكشوط. احجز في 60 ثانية عبر واتساب.</span>
+    <span data-lang="en">Nouakchott's first professional cleaning service. Book in 60 seconds on WhatsApp.</span>
+  </p>
+  <div class="hero-btns">
+    <button class="btn-black" onclick="openWA('m')">
+      <span data-li="fr" class="oni">📱 Réserver sur WhatsApp</span>
+      <span data-li="ar">📱 احجز عبر واتساب</span>
+      <span data-li="en">📱 Book on WhatsApp</span>
+    </button>
+    <button class="btn-gray" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+      <span data-li="fr" class="oni">Voir les services</span>
+      <span data-li="ar">عرض الخدمات</span>
+      <span data-li="en">See services</span>
+    </button>
+  </div>
+  <div class="scroll-hint"><div class="scroll-line"></div><span>scroll</span></div>
+</div>
+
+<!-- ── STATS ── -->
+<div class="stats">
+  <div class="stat">
+    <span class="stat-n">50+</span>
+    <span class="stat-l"><span data-li="fr" class="oni">Clients actifs</span><span data-li="ar">عميل نشط</span><span data-li="en">Active clients</span></span>
+  </div>
+  <div class="stat">
+    <span class="stat-n">100%</span>
+    <span class="stat-l"><span data-li="fr" class="oni">Ponctualité</span><span data-li="ar">دقة</span><span data-li="en">On time</span></span>
+  </div>
+  <div class="stat">
+    <span class="stat-n">5★</span>
+    <span class="stat-l"><span data-li="fr" class="oni">Satisfaction</span><span data-li="ar">رضا</span><span data-li="en">Satisfaction</span></span>
+  </div>
+  <div class="stat">
+    <span class="stat-n">&lt;1h</span>
+    <span class="stat-l"><span data-li="fr" class="oni">Réponse garantie</span><span data-li="ar">رد مضمون</span><span data-li="en">Response guaranteed</span></span>
+  </div>
+</div>
+
+<!-- ── SERVICES ── -->
+<section class="section svc-bg" id="services">
+  <div class="si">
+    <div class="s-label"><span data-li="fr" class="oni">Nos services</span><span data-li="ar">خدماتنا</span><span data-li="en">Our services</span></div>
+    <h2 class="s-h">
+      <span data-lang="fr" class="on">Tout ce dont vous<br><strong>avez besoin.</strong></span>
+      <span data-lang="ar">كل ما<br><strong>تحتاجه.</strong></span>
+      <span data-lang="en">Everything you<br><strong>need.</strong></span>
+    </h2>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-icon">🏠</div>
+        <div class="svc-name"><span data-li="fr" class="oni">Résidentiel</span><span data-li="ar">سكني</span><span data-li="en">Residential</span></div>
+        <p class="svc-desc"><span data-lang="fr" class="on">Appartements, villas, maisons. Équipe en uniforme, produits pro, facture incluse.</span><span data-lang="ar">شقق وفلل ومنازل. فريق بزي رسمي ومنتجات احترافية وفاتورة مشمولة.</span><span data-lang="en">Apartments, villas, homes. Uniformed team, professional products, invoice included.</span></p>
+        <div class="svc-price">1 500 – 7 000 MRU</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon">🏢</div>
+        <div class="svc-name"><span data-li="fr" class="oni">Bureaux & B2B</span><span data-li="ar">مكاتب وشركات</span><span data-li="en">Offices & B2B</span></div>
+        <p class="svc-desc"><span data-lang="fr" class="on">ONG, banques, cabinets, cliniques. Contrats mensuels, équipe dédiée, facturation pro.</span><span data-lang="ar">منظمات وبنوك وشركات وعيادات. عقود شهرية وفريق مخصص وفوترة احترافية.</span><span data-lang="en">NGOs, banks, firms, clinics. Monthly contracts, dedicated team, professional invoicing.</span></p>
+        <div class="svc-price">15 000 – 80 000 MRU / mois</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon">🏗️</div>
+        <div class="svc-name"><span data-li="fr" class="oni">Post-Construction</span><span data-li="ar">ما بعد البناء</span><span data-li="en">Post-Construction</span></div>
+        <p class="svc-desc"><span data-lang="fr" class="on">Nettoyage en profondeur après travaux. Poussière, gravats, finition impeccable avant remise.</span><span data-lang="ar">تنظيف عميق بعد البناء. غبار وحطام وتشطيب مثالي قبل التسليم.</span><span data-lang="en">Deep clean after construction. Dust, debris, flawless finish before handover.</span></p>
+        <div class="svc-price">10 000 – 40 000 MRU</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon">🏨</div>
+        <div class="svc-name"><span data-li="fr" class="oni">Hôtels & Résidences</span><span data-li="ar">فنادق وإقامات</span><span data-li="en">Hotels & Residences</span></div>
+        <p class="svc-desc"><span data-lang="fr" class="on">Rotation de chambres, espaces communs, service quotidien ou hebdomadaire sur mesure.</span><span data-lang="ar">تناوب الغرف والمساحات المشتركة وخدمة يومية أو أسبوعية مخصصة.</span><span data-lang="en">Room turnover, common areas, daily or weekly tailored service.</span></p>
+        <div class="svc-price">20 000 – 80 000 MRU / mois</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon">🚗</div>
+        <div class="svc-name"><span data-li="fr" class="oni">Intérieur Auto</span><span data-li="ar">داخلية السيارة</span><span data-li="en">Car Interior</span></div>
+        <p class="svc-desc"><span data-lang="fr" class="on">Nettoyage complet de l'habitacle. Aspirateur, surfaces, vitres, finition soignée.</span><span data-lang="ar">تنظيف شامل للمقصورة. مكنسة كهربائية وأسطح وزجاج وتشطيب عناية.</span><span data-lang="en">Full interior clean. Vacuuming, surfaces, windows, careful finish.</span></p>
+        <div class="svc-price">2 000 – 5 000 MRU</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon">✨</div>
+        <div class="svc-name"><span data-li="fr" class="oni">Grand Nettoyage</span><span data-li="ar">تنظيف شامل</span><span data-li="en">Deep Clean</span></div>
+        <p class="svc-desc"><span data-lang="fr" class="on">Nettoyage intensif de tout l'espace. Idéal avant emménagement, événement ou fin d'année.</span><span data-lang="ar">تنظيف مكثف لكامل المساحة. مثالي قبل الانتقال أو حفل أو نهاية السنة.</span><span data-lang="en">Intensive full-space clean. Ideal before moving in, events, or year-end.</span></p>
+        <div class="svc-price">4 000 – 10 000 MRU</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PRICING ── -->
+<section class="section prc-bg" id="pricing">
+  <div class="si">
+    <div class="s-label"><span data-li="fr" class="oni">Tarification</span><span data-li="ar">التسعير</span><span data-li="en">Pricing</span></div>
+    <h2 class="s-h">
+      <span data-lang="fr" class="on">Simple.<br><strong>Transparent. Juste.</strong></span>
+      <span data-lang="ar">بسيط.<br><strong>شفاف. عادل.</strong></span>
+      <span data-lang="en">Simple.<br><strong>Transparent. Fair.</strong></span>
+    </h2>
+    <p class="s-p">
+      <span data-lang="fr" class="on">Pas de négociation, pas de mauvaises surprises. Prix fixe, facture officielle après chaque intervention.</span>
+      <span data-lang="ar">لا تفاوض ولا مفاجآت. سعر ثابت وفاتورة رسمية بعد كل تدخل.</span>
+      <span data-lang="en">No negotiation, no bad surprises. Fixed price, official invoice after every visit.</span>
+    </p>
+    <div class="prc-grid">
+      <div class="prc-card">
+        <div class="prc-svc"><span data-li="fr" class="oni">Résidentiel standard</span><span data-li="ar">سكني عادي</span><span data-li="en">Standard residential</span></div>
+        <div class="prc-amt">1 500</div>
+        <div class="prc-unit">MRU / <span data-li="fr" class="oni">nettoyage</span><span data-li="ar">تنظيف</span><span data-li="en">clean</span></div>
+        <ul class="prc-feats">
+          <li><span data-li="fr" class="oni">Appartement 2–3 pièces</span><span data-li="ar">شقة 2-3 غرف</span><span data-li="en">2–3 room apartment</span></li>
+          <li><span data-li="fr" class="oni">Équipe en uniforme</span><span data-li="ar">فريق بزي رسمي</span><span data-li="en">Uniformed team</span></li>
+          <li><span data-li="fr" class="oni">Facture officielle incluse</span><span data-li="ar">فاتورة رسمية مشمولة</span><span data-li="en">Official invoice included</span></li>
+          <li><span data-li="fr" class="oni">Confirmation WhatsApp 24h avant</span><span data-li="ar">تأكيد واتساب قبل 24 ساعة</span><span data-li="en">WhatsApp confirmation 24h before</span></li>
+        </ul>
+        <button class="prc-btn" onclick="openWA('m')"><span data-li="fr" class="oni">Réserver →</span><span data-li="ar">احجز →</span><span data-li="en">Book →</span></button>
+      </div>
+      <div class="prc-card feat">
+        <div class="prc-badge">⭐ <span data-li="fr" class="oni">Le plus populaire</span><span data-li="ar">الأكثر طلباً</span><span data-li="en">Most popular</span></div>
+        <div class="prc-svc"><span data-li="fr" class="oni">Grand nettoyage complet</span><span data-li="ar">تنظيف شامل عميق</span><span data-li="en">Full deep clean</span></div>
+        <div class="prc-amt">5 000</div>
+        <div class="prc-unit">MRU / <span data-li="fr" class="oni">intervention</span><span data-li="ar">جلسة</span><span data-li="en">session</span></div>
+        <ul class="prc-feats">
+          <li><span data-li="fr" class="oni">Maison complète 3–5 pièces</span><span data-li="ar">منزل كامل 3-5 غرف</span><span data-li="en">Full home 3–5 rooms</span></li>
+          <li><span data-li="fr" class="oni">4 à 6 heures d'intervention</span><span data-li="ar">4 إلى 6 ساعات عمل</span><span data-li="en">4 to 6 hours of work</span></li>
+          <li><span data-li="fr" class="oni">Photos avant / après incluses</span><span data-li="ar">صور قبل وبعد مشمولة</span><span data-li="en">Before / after photos included</span></li>
+          <li><span data-li="fr" class="oni">Produits professionnels fournis</span><span data-li="ar">منتجات احترافية مقدمة</span><span data-li="en">Professional products provided</span></li>
+        </ul>
+        <button class="prc-btn w" onclick="openWA('m')"><span data-li="fr" class="oni">Réserver →</span><span data-li="ar">احجز →</span><span data-li="en">Book →</span></button>
+      </div>
+      <div class="prc-card">
+        <div class="prc-svc"><span data-li="fr" class="oni">Contrat entreprise</span><span data-li="ar">عقد شركة</span><span data-li="en">Business contract</span></div>
+        <div class="prc-amt">25 000</div>
+        <div class="prc-unit">MRU / <span data-li="fr" class="oni">mois</span><span data-li="ar">شهر</span><span data-li="en">month</span></div>
+        <ul class="prc-feats">
+          <li><span data-li="fr" class="oni">Bureau jusqu'à 15 postes</span><span data-li="ar">مكتب حتى 15 مقعداً</span><span data-li="en">Office up to 15 desks</span></li>
+          <li><span data-li="fr" class="oni">Facturation officielle mensuelle</span><span data-li="ar">فوترة رسمية شهرية</span><span data-li="en">Monthly official invoicing</span></li>
+          <li><span data-li="fr" class="oni">Équipe dédiée et formée</span><span data-li="ar">فريق مخصص ومدرب</span><span data-li="en">Dedicated trained team</span></li>
+          <li><span data-li="fr" class="oni">Devis sur mesure disponible</span><span data-li="ar">عرض مخصص متاح</span><span data-li="en">Custom quote available</span></li>
+        </ul>
+        <button class="prc-btn" onclick="openWA('mo')"><span data-li="fr" class="oni">Obtenir un devis →</span><span data-li="ar">احصل على عرض →</span><span data-li="en">Get a quote →</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY US ── -->
+<section class="section why-bg" id="why">
+  <div class="si">
+    <div class="s-label"><span data-li="fr" class="oni">Pourquoi nous</span><span data-li="ar">لماذا نحن</span><span data-li="en">Why us</span></div>
+    <h2 class="s-h">
+      <span data-lang="fr" class="on">La différence<br><strong>Sparkle Pro.</strong></span>
+      <span data-lang="ar">الفرق مع<br><strong>سباركل برو.</strong></span>
+      <span data-lang="en">The Sparkle Pro<br><strong>difference.</strong></span>
+    </h2>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-n">01</div>
+        <div class="pillar-t"><span data-li="fr" class="oni">On arrive à l'heure</span><span data-li="ar">نصل في الوقت</span><span data-li="en">We show up on time</span></div>
+        <p class="pillar-d"><span data-lang="fr" class="on">Confirmation 24h avant. Équipe ponctuelle, chaque fois sans exception.</span><span data-lang="ar">تأكيد قبل 24 ساعة. فريق دقيق في كل مرة دون استثناء.</span><span data-lang="en">24h confirmation. Punctual team, every single time.</span></p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-n">02</div>
+        <div class="pillar-t"><span data-li="fr" class="oni">Prix fixe</span><span data-li="ar">سعر ثابت</span><span data-li="en">Fixed price</span></div>
+        <p class="pillar-d"><span data-lang="fr" class="on">Pas de négociation. Pas de surprise. Facture officielle après chaque prestation.</span><span data-lang="ar">لا تفاوض. لا مفاجآت. فاتورة رسمية بعد كل خدمة.</span><span data-lang="en">No negotiation. No surprises. Official invoice after every service.</span></p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-n">03</div>
+        <div class="pillar-t"><span data-li="fr" class="oni">Équipe vérifiée</span><span data-li="ar">فريق موثوق</span><span data-li="en">Verified team</span></div>
+        <p class="pillar-d"><span data-lang="fr" class="on">Uniformes, produits certifiés, antécédents vérifiés. Vous faites confiance à votre équipe.</span><span data-lang="ar">زي رسمي ومنتجات معتمدة وموثوقون. تثق في فريقك.</span><span data-lang="en">Uniforms, certified products, background-checked. You trust your team.</span></p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-n">04</div>
+        <div class="pillar-t"><span data-li="fr" class="oni">Satisfait ou on revient</span><span data-li="ar">راضٍ أو نعود</span><span data-li="en">Satisfaction guaranteed</span></div>
+        <p class="pillar-d"><span data-lang="fr" class="on">Si le résultat ne vous convient pas, on revient. Sans argument, sans frais supplémentaires.</span><span data-lang="ar">إذا لم تكن راضياً نعود. لا جدال ولا رسوم إضافية.</span><span data-lang="en">If it's not right, we come back. No argument, no extra charge.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TIKTOK ── -->
+<section class="section tt-bg" id="tiktok">
+  <div class="si">
+    <div class="s-label">TikTok & Social Media</div>
+    <h2 class="s-h">
+      <span data-lang="fr" class="on">Suivez<br><strong>l'aventure.</strong></span>
+      <span data-lang="ar">تابعوا<br><strong>المغامرة.</strong></span>
+      <span data-lang="en">Follow<br><strong>the journey.</strong></span>
+    </h2>
+    <p class="s-p">
+      <span data-lang="fr" class="on">Deux jeunes entrepreneurs mauritaniens qui construisent depuis zéro. Avant/après, coulisses, conseils — suivez-nous sur TikTok.</span>
+      <span data-lang="ar">شابان موريتانيان يبنيان من الصفر. قبل وبعد، كواليس، نصائح — تابعونا على تيكتوك.</span>
+      <span data-lang="en">Two young Mauritanian entrepreneurs building from zero. Before/after, behind the scenes, tips — follow us on TikTok.</span>
+    </p>
+    <div class="tt-grid">
+      <div class="tt-card">
+        <div class="tt-num">01</div>
+        <div class="tt-title"><span data-li="fr" class="oni">Avant / Après</span><span data-li="ar">قبل وبعد</span><span data-li="en">Before / After</span></div>
+        <p class="tt-desc"><span data-lang="fr" class="on">Les transformations les plus satisfaisantes de Nouakchott. Chaque job est du contenu.</span><span data-lang="ar">أكثر تحولات نواكشوط إرضاءً. كل عمل هو محتوى.</span><span data-lang="en">The most satisfying transformations in Nouakchott. Every job is content.</span></p>
+      </div>
+      <div class="tt-card">
+        <div class="tt-num">02</div>
+        <div class="tt-title"><span data-li="fr" class="oni">Coulisses</span><span data-li="ar">كواليس</span><span data-li="en">Behind the scenes</span></div>
+        <p class="tt-desc"><span data-lang="fr" class="on">Une journée dans la vie de Sparkle Pro — de 7h du matin au dernier client.</span><span data-lang="ar">يوم في حياة سباركل برو — من السابعة صباحاً حتى آخر عميل.</span><span data-lang="en">A day in the life of Sparkle Pro — from 7am to the last client.</span></p>
+      </div>
+      <div class="tt-card">
+        <div class="tt-num">03</div>
+        <div class="tt-title"><span data-li="fr" class="oni">Conseils Pro</span><span data-li="ar">نصائح احترافية</span><span data-li="en">Pro Tips</span></div>
+        <p class="tt-desc"><span data-lang="fr" class="on">Les astuces de nettoyage que les pros utilisent. Vous regarderez, et vous nous appellerez.</span><span data-lang="ar">خدع التنظيف التي يستخدمها المحترفون. ستشاهد وستتصل بنا.</span><span data-lang="en">Cleaning tricks the pros use. You'll watch — then you'll call us.</span></p>
+      </div>
+      <div class="tt-card">
+        <div class="tt-num">04</div>
+        <div class="tt-title"><span data-li="fr" class="oni">Réactions Clients</span><span data-li="ar">ردود الفعل</span><span data-li="en">Client Reactions</span></div>
+        <p class="tt-desc"><span data-lang="fr" class="on">Filmer la réaction d'un client qui rentre dans son espace impeccable. L'émotion vend.</span><span data-lang="ar">تصوير ردود فعل العميل عند دخوله مساحته المثالية. المشاعر تبيع.</span><span data-lang="en">Film a client walking into their spotless space. Emotion sells.</span></p>
+      </div>
+      <div class="tt-card">
+        <div class="tt-num">05</div>
+        <div class="tt-title"><span data-li="fr" class="oni">Identité Mauritanienne</span><span data-li="ar">الهوية الموريتانية</span><span data-li="en">Mauritanian Pride</span></div>
+        <p class="tt-desc"><span data-lang="fr" class="on">Deux jeunes 🇲🇷 qui construisent leur business depuis zéro. Le récit entrepreneurial réel.</span><span data-lang="ar">شابان 🇲🇷 يبنيان عملهما من الصفر. القصة الريادية الحقيقية.</span><span data-lang="en">Two young 🇲🇷 building their business from scratch. The real entrepreneur story.</span></p>
+      </div>
+      <div class="tt-card" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:var(--black);border-color:var(--black);">
+        <div style="font-size:36px;margin-bottom:1rem;">📱</div>
+        <div class="tt-title" style="color:white;">@SparkleProMR</div>
+        <p class="tt-desc" style="color:rgba(255,255,255,0.45);margin-bottom:1.25rem;"><span data-lang="fr" class="on">Suivez-nous sur TikTok & Instagram</span><span data-lang="ar">تابعونا على تيكتوك وإنستغرام</span><span data-lang="en">Follow us on TikTok & Instagram</span></p>
+        <a href="https://tiktok.com/@SparkleProMR" target="_blank" style="background:white;color:black;border-radius:980px;padding:10px 22px;font-size:13px;font-weight:500;text-decoration:none;transition:all .2s;">TikTok →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA BAND ── -->
+<div class="cta-band">
+  <h2>
+    <span data-lang="fr" class="on">Prêt pour un espace<br><strong>vraiment propre ?</strong></span>
+    <span data-lang="ar">مستعد لمساحة<br><strong>نظيفة حقاً؟</strong></span>
+    <span data-lang="en">Ready for a space<br><strong>truly clean?</strong></span>
+  </h2>
+  <p>
+    <span data-lang="fr" class="on">Réservez en 60 secondes. Réponse garantie en moins d'une heure.</span>
+    <span data-lang="ar">احجز في 60 ثانية. رد مضمون في أقل من ساعة.</span>
+    <span data-lang="en">Book in 60 seconds. Response guaranteed in under an hour.</span>
+  </p>
+  <div class="cta-btns">
+    <button class="btn-white-solid" onclick="openWA('m')">📱 Mohamed — +222 31 31 75 31</button>
+    <button class="btn-white-outline" onclick="openWA('mo')">📱 Moulaye — +222 46 90 21 21</button>
+  </div>
+</div>
+
+<!-- ── CONTACT ── -->
+<section class="section contact-bg" id="contact">
+  <div class="si">
+    <div class="s-label"><span data-li="fr" class="oni">Nous contacter</span><span data-li="ar">تواصل معنا</span><span data-li="en">Get in touch</span></div>
+    <h2 class="s-h">
+      <span data-lang="fr" class="on">Parlons de<br><strong>votre espace.</strong></span>
+      <span data-lang="ar">لنتحدث عن<br><strong>مساحتك.</strong></span>
+      <span data-lang="en">Let's talk about<br><strong>your space.</strong></span>
+    </h2>
+    <div class="contact-grid">
+      <div class="wa-card">
+        <div class="wa-bubble">💬</div>
+        <div class="wa-title">WhatsApp</div>
+        <div class="wa-sub"><span data-lang="fr" class="on">Deux lignes disponibles — réponse en moins d'une heure</span><span data-lang="ar">خطان متاحان — رد في أقل من ساعة</span><span data-lang="en">Two lines available — response in under an hour</span></div>
+        <div class="wa-nums">
+          <div class="wa-row">
+            <span class="wa-row-label">Mohamed</span>
+            <span class="wa-row-num">+222 31 31 75 31</span>
+          </div>
+          <div class="wa-row">
+            <span class="wa-row-label">Moulaye</span>
+            <span class="wa-row-num">+222 46 90 21 21</span>
+          </div>
+        </div>
+        <div class="wa-ctas">
+          <button class="wa-btn-g" onclick="openWA('m')">
+            <span data-li="fr" class="oni">📱 Contacter Mohamed</span>
+            <span data-li="ar">📱 تواصل مع محمد</span>
+            <span data-li="en">📱 Contact Mohamed</span>
+          </button>
+          <button class="wa-btn-go" onclick="openWA('mo')">
+            <span data-li="fr" class="oni">📱 Contacter Moulaye</span>
+            <span data-li="ar">📱 تواصل مع مولاي</span>
+            <span data-li="en">📱 Contact Moulaye</span>
+          </button>
+        </div>
+        <div class="wa-note"><span data-lang="fr" class="on">Disponible 7j/7 — 8h à 20h</span><span data-lang="ar">متاح 7 أيام — 8 صباحاً حتى 8 مساءً</span><span data-lang="en">Available 7 days/week — 8am to 8pm</span></div>
+      </div>
+      <div class="form-card">
+        <div class="form-title"><span data-li="fr" class="oni">Demander un devis</span><span data-li="ar">اطلب عرض سعر</span><span data-li="en">Request a quote</span></div>
+        <div class="form-sub"><span data-lang="fr" class="on">On vous répond dans les 24 heures via WhatsApp.</span><span data-lang="ar">نرد عليكم في غضون 24 ساعة عبر واتساب.</span><span data-lang="en">We'll get back to you within 24 hours via WhatsApp.</span></div>
+        <div class="fg">
+          <label class="fl" for="f-name"><span data-li="fr" class="oni">Nom complet</span><span data-li="ar">الاسم الكامل</span><span data-li="en">Full name</span></label>
+          <input class="fi" type="text" id="f-name" autocomplete="name">
+        </div>
+        <div class="fg">
+          <label class="fl" for="f-phone"><span data-li="fr" class="oni">WhatsApp / Téléphone</span><span data-li="ar">واتساب / هاتف</span><span data-li="en">WhatsApp / Phone</span></label>
+          <input class="fi" type="tel" id="f-phone" autocomplete="tel">
+        </div>
+        <div class="fg">
+          <label class="fl" for="f-service"><span data-li="fr" class="oni">Type de service</span><span data-li="ar">نوع الخدمة</span><span data-li="en">Service type</span></label>
+          <select class="fs" id="f-service">
+            <option value="">—</option>
+            <option>Résidentiel / سكني / Residential</option>
+            <option>Bureaux & B2B / مكاتب / Offices</option>
+            <option>Grand Nettoyage / تنظيف عميق / Deep Clean</option>
+            <option>Post-Construction</option>
+            <option>Hôtel / فندق / Hotel</option>
+            <option>Voiture / سيارة / Car</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label class="fl" for="f-msg"><span data-li="fr" class="oni">Message (optionnel)</span><span data-li="ar">رسالة (اختياري)</span><span data-li="en">Message (optional)</span></label>
+          <textarea class="fta" id="f-msg"></textarea>
+        </div>
+        <button class="f-submit" onclick="submitForm()">
+          <span data-li="fr" class="oni">Envoyer la demande →</span>
+          <span data-li="ar">أرسل الطلب →</span>
+          <span data-li="en">Send request →</span>
+        </button>
+        <div class="toast" id="toast">
+          ✓ <span data-lang="fr" class="on">Reçu ! On vous contacte sous 24h via WhatsApp.</span>
+          <span data-lang="ar">تم الاستلام! سنتصل بك خلال 24 ساعة عبر واتساب.</span>
+          <span data-lang="en">Received! We'll contact you within 24h via WhatsApp.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="f-logo">Sparkle<span>Pro</span></div>
+  <div class="f-links">
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#tiktok">TikTok</a>
+    <a href="#contact">Contact</a>
+    <a href="https://wa.me/22231317531" target="_blank">WhatsApp</a>
+  </div>
+  <div class="f-copy">© 2025 Sparkle Pro — Nouakchott 🇲🇷</div>
+</footer>
+
+<script>
+  const NUMS = { m: '22231317531', mo: '22246902121' };
+  const MSGS = {
+    fr: 'Bonjour Sparkle Pro ! Je voudrais réserver un service de nettoyage.',
+    ar: 'مرحباً سباركل برو! أريد حجز خدمة تنظيف.',
+    en: 'Hello Sparkle Pro! I would like to book a cleaning service.'
+  };
+  let lang = 'fr';
+
+  function setL(l) {
+    lang = l;
+    document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('on', el.dataset.lang === l));
+    document.querySelectorAll('[data-li]').forEach(el => el.classList.toggle('oni', el.dataset.li === l));
+    document.querySelectorAll('.lp').forEach(btn => btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === l));
+    document.documentElement.lang = l;
+    document.body.style.direction = l === 'ar' ? 'rtl' : 'ltr';
+  }
+
+  function openWA(who) {
+    const num = NUMS[who] || NUMS.m;
+    const msg = encodeURIComponent(MSGS[lang] || MSGS.fr);
+    window.open('https://wa.me/' + num + '?text=' + msg, '_blank');
+  }
+
+  function submitForm() {
+    const nameEl  = document.getElementById('f-name');
+    const phoneEl = document.getElementById('f-phone');
+    const service = document.getElementById('f-service').value;
+    const msgExtra = document.getElementById('f-msg').value.trim();
+    const name  = nameEl.value.trim();
+    const phone = phoneEl.value.trim();
+
+    nameEl.classList.toggle('err', !name);
+    phoneEl.classList.toggle('err', !phone);
+    if (!name || !phone) return;
+
+    const txt = [
+      '🧹 Nouveau devis Sparkle Pro',
+      'Nom: ' + name,
+      'Tél: ' + phone,
+      'Service: ' + (service || 'Non précisé'),
+      msgExtra ? 'Message: ' + msgExtra : ''
+    ].filter(Boolean).join('\n');
+
+    window.open('https://wa.me/' + NUMS.m + '?text=' + encodeURIComponent(txt), '_blank');
+
+    document.getElementById('toast').style.display = 'block';
+    ['f-name','f-phone','f-msg'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('f-service').value = '';
+    nameEl.classList.remove('err');
+    phoneEl.classList.remove('err');
+  }
+
+  // Init on load
+  setL('fr');
+</script>
+</body>
+</html>
